@@ -45,13 +45,13 @@ window.PORTFOLIO = {
     },
     {
       id: "nlp",
-      title: "NLP pipeline at Radical AI",
+      title: "Natural language processing pipeline",
       category: "AI",
       categories: ["AI", "Software"],
       art: "language",
       featured: true,
       summary: "A natural language processing pipeline built during an AI engineering internship.",
-      description: "Worked on a natural language processing pipeline and model optimization at Radical AI, applying software engineering to an applied AI workflow.",
+      description: "Developed a natural language processing pipeline and helped optimize models during an AI engineering internship.",
       contributions: [
         "Developed components of a natural language processing pipeline.",
         "Helped optimize AI models as part of the engineering workflow."
@@ -66,7 +66,7 @@ window.PORTFOLIO = {
       art: "evaluation",
       featured: false,
       summary: "Structured review of language-model responses, focusing on reasoning and consistency.",
-      description: "Contributed to an independent AI evaluation engagement with Handshake AI Solutions, reviewing model-generated responses against structured criteria.",
+      description: "Contributed to an independent AI evaluation engagement, reviewing model-generated responses against structured criteria.",
       contributions: [
         "Evaluated responses for reasoning quality and factual consistency.",
         "Provided structured feedback on model outputs."
@@ -81,7 +81,7 @@ window.PORTFOLIO = {
       art: "speech",
       featured: true,
       summary: "A web-based speech recognition experience developed during a frontend internship.",
-      description: "Contributed to the frontend development of a web speech recognition system at Tianyima Information Industry.",
+      description: "Contributed to the frontend development of a web speech recognition system during a software internship.",
       contributions: [
         "Helped build the web interface for a speech recognition workflow.",
         "Worked with the team to connect interface behavior to recognition features."
@@ -122,9 +122,9 @@ window.PORTFOLIO = {
     }
   ],
   experience: [
-    { type: "AI evaluation", name: "Handshake AI Solutions", description: "Independent contributor evaluating language-model responses for reasoning and consistency.", tag: "Research" },
-    { type: "NLP engineering", name: "Radical AI", description: "Worked on a natural language processing pipeline and helped optimize AI models.", tag: "AI" },
-    { type: "Frontend development", name: "Tianyima Information Industry", description: "Contributed to a web-based speech recognition system during a frontend internship.", tag: "Software" },
+    { type: "Independent contributor", name: "AI model evaluation", description: "Evaluated language-model responses for reasoning and consistency.", tag: "Research" },
+    { type: "AI engineering internship", name: "NLP pipeline development", description: "Worked on a natural language processing pipeline and helped optimize AI models.", tag: "AI" },
+    { type: "Frontend internship", name: "Web speech recognition", description: "Contributed to a web-based speech recognition system.", tag: "Software" },
     { type: "Wearable research", name: "SPG wearable project", description: "Contributed to camera-based physiological signal processing and device testing.", tag: "Research" }
   ],
   education: [
