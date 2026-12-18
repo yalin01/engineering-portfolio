@@ -122,9 +122,9 @@ window.PORTFOLIO = {
     }
   ],
   experience: [
-    { type: "Independent contributor", name: "AI model evaluation", description: "Evaluated language-model responses for reasoning and consistency.", tag: "Research" },
-    { type: "AI engineering internship", name: "NLP pipeline development", description: "Worked on a natural language processing pipeline and helped optimize AI models.", tag: "AI" },
-    { type: "Frontend internship", name: "Web speech recognition", description: "Contributed to a web-based speech recognition system.", tag: "Software" },
+    { type: "AI evaluation", name: "Handshake AI Solutions", description: "Independent contributor evaluating language-model responses for reasoning and consistency.", tag: "Research" },
+    { type: "NLP engineering", name: "Radical AI", description: "Worked on a natural language processing pipeline and helped optimize AI models.", tag: "AI" },
+    { type: "Frontend development", name: "Tianyima Information Industry", description: "Contributed to a web-based speech recognition system during a frontend internship.", tag: "Software" },
     { type: "Wearable research", name: "SPG wearable project", description: "Contributed to camera-based physiological signal processing and device testing.", tag: "Research" }
   ],
   education: [
